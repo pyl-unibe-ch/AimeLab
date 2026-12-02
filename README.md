@@ -1,3 +1,4 @@
+<img width="630" height="194" alt="Lab Logo" src="https://github.com/user-attachments/assets/54aa457d-3a76-4274-8110-42ffa485b170" />
 # AimeLab – Sleep, Memory & Emotions
 
 **Institute of Physiology, University of Bern, Switzerland**

@@ -1,0 +1,18 @@
+AimeLab – Sleep, Memory & Emotions
+
+Institute of Physiology, University of Bern, Switzerland
+
+This repository hosts analysis code associated with scientific publications from the Sleep, Memory & Emotions Lab.
+
+Our research focuses on the neural circuits and mechanisms underlying sleep-dependent emotional memory processing in health and disease.
+
+Publications and analysis code
+
+Acetylcholine bidirectionally tunes emotion-encoding synapses during REM sleep – Aime et al.
+
+Contact
+
+Dr. Mattia Aime
+Institute of Physiology
+University of Bern, Switzerland
+mattia.aime@unibe.ch
